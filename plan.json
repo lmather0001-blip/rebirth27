@@ -1,0 +1,543 @@
+{
+  "workouts": [
+    {
+      "name": "Push",
+      "day": "Monday",
+      "exercises": [
+        {
+          "name": "Incline barbell bench press",
+          "reps": "4 × 5"
+        },
+        {
+          "name": "Flat dumbbell press",
+          "reps": "3 × 10"
+        },
+        {
+          "name": "Cable chest fly",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Skull crushers",
+          "reps": "3 × 8"
+        },
+        {
+          "name": "Overhead cable tricep extension",
+          "reps": "3 × 12"
+        },
+        {
+          "name": "Rope pushdown",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Shoulder press machine",
+          "reps": "3 × 10"
+        },
+        {
+          "name": "Dumbbell lateral raise",
+          "reps": "3 × 30"
+        },
+        {
+          "name": "Banded neck holds",
+          "reps": "3 × 90 sec"
+        },
+        {
+          "name": "Banded neck extension forward and back",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Weighted decline crunch",
+          "reps": "4 × 12"
+        },
+        {
+          "name": "Ab wheel rollout",
+          "reps": "4 × 10"
+        }
+      ]
+    },
+    {
+      "name": "Legs",
+      "day": "Tuesday",
+      "exercises": [
+        {
+          "name": "Barbell back squat",
+          "reps": "4 × 5"
+        },
+        {
+          "name": "Leg press",
+          "reps": "4 × 12"
+        },
+        {
+          "name": "Leg extension",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Romanian deadlift",
+          "reps": "4 × 8"
+        },
+        {
+          "name": "Lying leg curl",
+          "reps": "3 × 12"
+        },
+        {
+          "name": "Standing calf raise",
+          "reps": "4 × 20"
+        },
+        {
+          "name": "Seated calf raise",
+          "reps": "3 × 25"
+        },
+        {
+          "name": "Dumbbell lateral raise",
+          "reps": "3 × 30"
+        },
+        {
+          "name": "Rope bicep curls",
+          "reps": "2 × failure"
+        },
+        {
+          "name": "Rope tricep pushdowns",
+          "reps": "2 × failure"
+        },
+        {
+          "name": "Leg raises",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Russian twists",
+          "reps": "3 × 20"
+        },
+        {
+          "name": "Plank",
+          "reps": "3 × max"
+        }
+      ]
+    },
+    {
+      "name": "Pull",
+      "day": "Thursday",
+      "exercises": [
+        {
+          "name": "Deadlift",
+          "reps": "3 × 5"
+        },
+        {
+          "name": "Barbell bent over row",
+          "reps": "4 × 5"
+        },
+        {
+          "name": "Weighted pull ups",
+          "reps": "4 × 6"
+        },
+        {
+          "name": "Lat pulldown",
+          "reps": "3 × 12"
+        },
+        {
+          "name": "Seated cable row wide upper",
+          "reps": "4 × 10"
+        },
+        {
+          "name": "Face pulls",
+          "reps": "4 × 20"
+        },
+        {
+          "name": "Banded neck holds",
+          "reps": "3 × 90 sec"
+        },
+        {
+          "name": "Banded neck extension forward and back",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Cable lateral raise",
+          "reps": "3 × 15 each"
+        },
+        {
+          "name": "Dumbbell lateral raise",
+          "reps": "3 × 30"
+        },
+        {
+          "name": "Weighted decline crunch",
+          "reps": "4 × 12"
+        },
+        {
+          "name": "Ab wheel rollout",
+          "reps": "4 × 10"
+        }
+      ]
+    },
+    {
+      "name": "Arms + legs",
+      "day": "Friday",
+      "exercises": [
+        {
+          "name": "Leg press",
+          "reps": "2 × 8 + 2 × 15"
+        },
+        {
+          "name": "Leg extension",
+          "reps": "3 × 12"
+        },
+        {
+          "name": "Leg curl",
+          "reps": "3 × 12"
+        },
+        {
+          "name": "EZ bar curl",
+          "reps": "4 × 8"
+        },
+        {
+          "name": "Incline dumbbell curl",
+          "reps": "3 × 10"
+        },
+        {
+          "name": "Hammer curl",
+          "reps": "3 × 12"
+        },
+        {
+          "name": "Skull crushers",
+          "reps": "4 × 8"
+        },
+        {
+          "name": "Overhead rope tricep extension",
+          "reps": "3 × 10"
+        },
+        {
+          "name": "Cable pushdown",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Banded neck holds",
+          "reps": "3 × 90 sec"
+        },
+        {
+          "name": "Banded neck extension forward and back",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Dumbbell lateral raise",
+          "reps": "3 × 30"
+        },
+        {
+          "name": "Leg raises",
+          "reps": "3 × 15"
+        },
+        {
+          "name": "Russian twists",
+          "reps": "3 × 20"
+        },
+        {
+          "name": "Plank",
+          "reps": "3 × max"
+        }
+      ]
+    }
+  ],
+  "meals": [
+    {
+      "name": "Breakfast",
+      "food": "4 eggs, grass-fed butter, 4 slices sourdough, 1 avocado, black coffee."
+    },
+    {
+      "name": "Post workout",
+      "food": "1 banana and 30 g Coco Pops."
+    },
+    {
+      "name": "Lunch",
+      "food": "Salmon fillet, 280 g cooked white rice, 4 eggs, grass-fed butter, 1 avocado and 1 tbsp olive oil."
+    },
+    {
+      "name": "Dinner",
+      "food": "300 g sirloin steak cooked in grass-fed butter, 280 g roasted sweet potato and steamed broccoli with olive oil."
+    },
+    {
+      "name": "Pre bed",
+      "food": "4 whole eggs and 25 g Brazil nuts."
+    }
+  ],
+  "cancellations": {
+    "Sky": {
+      "subject": "Urgent cancellation request and outstanding balance",
+      "body": "Dear Sky Customer Services,\n\nI am writing to request the cancellation of my Sky subscription at the earliest possible date.\n\nI am experiencing financial difficulties, and my latest payment is overdue. I would like to cancel my service and resolve any outstanding balance.\n\nPlease treat this message as formal notice of cancellation from today.\n\nPlease confirm in writing the earliest cancellation date, any outstanding payments and early termination charges, whether any cancellation charges can be waived or reduced due to financial hardship, whether a manageable repayment arrangement is available, and any equipment I need to return.\n\nPlease do not renew my subscription or add any further services.\n\nName  Lawrence Mather\nAccount number  [Enter account number]\n\nKind regards,\nLawrence Mather",
+      "url": "https://www.sky.com/help",
+      "tasks": [
+        "Contact provider",
+        "Request cancellation and discuss arrears",
+        "Confirm end date and final balance",
+        "Save written confirmation"
+      ]
+    },
+    "Vitality": {
+      "subject": "Urgent policy cancellation and overdue premium",
+      "body": "Dear Vitality Customer Services,\n\nI am writing to request the cancellation of my Vitality policy at the earliest possible date.\n\nMy circumstances have changed, and I can no longer afford the ongoing monthly premium. My latest payment is overdue.\n\nPlease treat this message as formal notice of my intention to cancel.\n\nPlease confirm in writing the effective cancellation date, the amount of any outstanding premium, whether any outstanding amount or cancellation charge can be reduced or waived due to financial hardship, whether any further payments will be collected, and when my cover will end.\n\nI do not wish to renew the policy. Please confirm once the cancellation has been processed.\n\nName  Lawrence Mather\nPolicy number  [Enter policy number]\n\nKind regards,\nLawrence Mather",
+      "url": "https://www.vitality.co.uk/contact/manage-my-plan/",
+      "tasks": [
+        "Contact provider",
+        "Request cancellation and discuss arrears",
+        "Confirm end date and final balance",
+        "Save written confirmation"
+      ]
+    }
+  },
+  "habits": [
+    "Sleep plan followed",
+    "Meals and hydration",
+    "Training or recovery",
+    "Work / career action",
+    "Kit and meals ready",
+    "Wind-down completed"
+  ],
+  "categories": [
+    "Fuel",
+    "Food",
+    "Supplements",
+    "Personal"
+  ],
+  "weeklyBudgets": {
+    "Fuel": 23,
+    "Food": 80,
+    "Supplements": 23,
+    "Personal": 35
+  },
+  "budgetNames": [
+    "Parents",
+    "Food",
+    "Fuel",
+    "Subscriptions",
+    "Motorbike insurance savings",
+    "Supplements",
+    "Personal / irregular",
+    "Long-term savings",
+    "Buffer"
+  ],
+  "months": [
+    {
+      "budget": [
+        1000,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        900,
+        108
+      ],
+      "pots": [
+        900,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": [
+        1000,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        900,
+        108
+      ],
+      "pots": [
+        900,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": [
+        1000,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        900,
+        108
+      ],
+      "pots": [
+        900,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": [
+        1000,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        900,
+        108
+      ],
+      "pots": [
+        900,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": [
+        0,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        1800,
+        208
+      ],
+      "pots": [
+        1400,
+        400,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": [
+        0,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        1800,
+        208
+      ],
+      "pots": [
+        0,
+        1800,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": [
+        0,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        1800,
+        208
+      ],
+      "pots": [
+        0,
+        1800,
+        0,
+        0
+      ]
+    },
+    {
+      "budget": [
+        0,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        1800,
+        208
+      ],
+      "pots": [
+        0,
+        0,
+        900,
+        900
+      ]
+    },
+    {
+      "budget": [
+        0,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        1800,
+        208
+      ],
+      "pots": [
+        0,
+        0,
+        900,
+        900
+      ]
+    },
+    {
+      "budget": [
+        0,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        1800,
+        208
+      ],
+      "pots": [
+        0,
+        0,
+        900,
+        900
+      ]
+    },
+    {
+      "budget": [
+        0,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        1800,
+        208
+      ],
+      "pots": [
+        0,
+        0,
+        900,
+        900
+      ]
+    },
+    {
+      "budget": [
+        0,
+        347,
+        100,
+        175,
+        120,
+        100,
+        150,
+        1800,
+        208
+      ],
+      "pots": [
+        0,
+        0,
+        900,
+        900
+      ]
+    }
+  ]
+}
